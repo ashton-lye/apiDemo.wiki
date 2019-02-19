@@ -12,7 +12,8 @@ This project was originally created for an assignment in the Web Applications De
 
 <br>
 API's used:  
- 
-Google Geocoding and Maps API: https://developers.google.com/maps/documentation/javascript/tutorial  
+  
+Google Geocoding API: https://developers.google.com/maps/documentation/geocoding/start   
+Google Maps API: https://developers.google.com/maps/documentation/javascript/tutorial  
 Sunrise-Sunset API: https://sunrise-sunset.org/api  
 TimezoneDB API: https://timezonedb.com/api
