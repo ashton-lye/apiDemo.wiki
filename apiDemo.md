@@ -9,6 +9,9 @@ A list of previously searched locations is displayed on the right. The list item
 This project was originally created for an assignment in the Web Applications Development paper I studied during my third year of study. I earned an A+ grade for the assignment and for the paper overall.
 
 API's used:
+
 Google Geocoding and Maps API: https://developers.google.com/maps/documentation/javascript/tutorial
+
 Sunrise-Sunset API: https://sunrise-sunset.org/api
+
 TimezoneDB API: https://timezonedb.com/api
