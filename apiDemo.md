@@ -6,7 +6,7 @@ Once a location has been searched, the bottom search bar can be used to search f
 
 A list of previously searched locations is displayed on the right. The list items can be clicked on to re-display that location and it's details.
 
-This project was originally created for an assignment in the Web Applications Development paper I studied during my third year of study. I earned an A+ grade for the assignment and for the paper overall.
+This project was originally created for an assignment in the Web Applications Development paper I studied during my third year of study. I earned an A+ grade for the assignment and for the paper overall.  
 
 
 API's used:  
